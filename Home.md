@@ -78,9 +78,7 @@ Nombre de jours année : 	365
 -	Nombre de fractionnés	2
 -	Nombres de CA cadre	3
 
-Soit TOTAL jours travaillés	203
-
-X Taux d'occupation projet	0,9
+Soit TOTAL jours travaillés	203 jours x Taux d'occupation projet	0,9 =
 
 Soit TOTAL jours vendables	183	
 	
