@@ -133,3 +133,18 @@ Prenons l’exemple d’un projet (PROJET X) de 10j, vendu à 500€ (hors inves
   * Coût réel : 432 €
   * Taxe fonctionnement : 200€
   * Taxe Hors projet : 50€
+
+<table>
+<tr>
+  <td colspan="2">Charges</td>
+  <td colspan="2">Recettes</td>
+  <td>solde</td>
+</tr>
+<tr>
+ <td>Personnel</td>
+ <td>10*500€</td>
+ <td>Projet</td>
+ <td>10*500€</td>
+ <td></td>
+</tr>
+</table>
