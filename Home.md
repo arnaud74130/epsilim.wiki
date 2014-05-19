@@ -165,3 +165,57 @@ Prenons l’exemple d’un projet (PROJET X) de 10j, vendu à 500€ (hors inves
  <td colspan="6" align="right">0 €</td>
 <tr>
 </table>
+
+En vue projet, la charge associée au personnel englobe « en théorie » la totalité des dépenses annexes (fonctionnement, hors projet, etc.)
+
+Cependant, cette vue est très pratique pour les discussions avec le financeur. En effet, le coût réel, le taux de contribution au fonctionnement, etc. sont des arbitrages internes et sont GCS dépendant (on pourrait avoir une dotation de l’ARS pour le fonctionnement et par conséquent supprimer cette taxe). De plus, certaines charges peuvent être soumises à négociation (ex : refus d’un déplacement, participation à hauteur de 50% sur un événement, etc.) bref, cette vue permet d’obtenir la situation vis-à-vis du financeur.
+
+## Vue réelle
+
+La vue réelle reflète la totalité des dépenses et impute sur la recette la part de fonctionnement et hors projet ainsi que la totalité des charges rentrées.
+
+<table>
+<tr>
+  <td colspan="2">Charges</td>
+  <td colspan="2">Recettes</td>
+  <td>solde</td>
+</tr>
+<tr>
+ <td>Personnel</td>
+ <td>10*432€</td>
+ <td>Projet</td>
+ <td>10*500€</td>
+ <td> 0 € </td>
+</tr>
+<tr>
+ <td>Fonctionnement</td>
+ <td>10*200€</td>
+ <td></td>
+ <td></td>
+ <td></td>
+</tr>
+<tr>
+ <td>Hors-Projet</td>
+ <td>10*50€</td>
+ <td></td>
+ <td></td>
+ <td></td>
+</tr>
+<tr>
+ <td>Investissement</td>
+ <td> 3000 € </td>
+ <td>Investissement</td>
+ <td>3 000 € </td>
+ <td> 0 €</td>
+</tr>
+<tr>
+ <td>Sous-traitance</td>
+ <td> 1 500 €</td>
+ <td>Sous-traitance</td>
+ <td>1 500 € </td>
+ <td> 0 €</td>
+</tr>
+<tr>
+ <td colspan="6" align="right">- 1820 €</td>
+<tr>
+</table>
