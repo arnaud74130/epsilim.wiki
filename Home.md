@@ -145,14 +145,14 @@ Prenons l’exemple d’un projet (PROJET X) de 10j, vendu à 500€ (hors inves
  <td>10*500€</td>
  <td>Projet</td>
  <td>10*500€</td>
- <td> 0</td>
+ <td> 0 € </td>
 </tr>
 <tr>
  <td>Investissement</td>
  <td> 3000 € </td>
  <td>Investissement</td>
  <td>3 000 € </td>
- <td> 0 </td>
+ <td> 0 €</td>
 </tr>
 <tr>
  <td>Sous-traitance</td>
@@ -162,6 +162,6 @@ Prenons l’exemple d’un projet (PROJET X) de 10j, vendu à 500€ (hors inves
  <td> 0 €</td>
 </tr>
 <tr>
- <td colspan="6">0 €</td>
+ <td colspan="6" align="right">0 €</td>
 <tr>
 </table>
