@@ -23,7 +23,7 @@ Pour obtenir cette valeur il faut ramener ce montant annuel sur 1 journée. Ains
 Une personne coûte à l'année: 70 000 €
 Le nombre de jours travaillable = 365 - week-ends (104) - jours fériés (10) => 251
 
-à compléter...
+coût réel = 70 000 / 251 = 278,88 €
 
 
 ## Au niveau des droits d'accès
