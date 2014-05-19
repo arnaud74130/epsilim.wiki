@@ -6,6 +6,7 @@ Un des postulats est l’équivalence des résultats sur une période donnée. U
 
 Le logiciel permet pour l’ensemble des indicateurs financiers (Charges, recettes, compte de résultat, etc.) de restreindre les calculs sur une période. 
 
+
 ![periode](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/periode.png)
 
 # Vues
