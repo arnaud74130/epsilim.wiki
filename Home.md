@@ -185,7 +185,7 @@ La vue réelle reflète la totalité des dépenses et impute sur la recette la p
  <td>10*432€</td>
  <td>Projet</td>
  <td>10*500€</td>
- <td> 0 € </td>
+ <td> -1820 € </td>
 </tr>
 <tr>
  <td>Fonctionnement</td>
