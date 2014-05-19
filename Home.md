@@ -65,9 +65,11 @@ Clef = Nombre d’ETP
 Le fonctionnement est réparti entre les chantiers qui génèrent des recettes (jours vendus, hors chantiers neutres). La masse totale du fonctionnement estimée en début d’année est répartie sur le nombre de jours vendables (en principe 183 jours par chef de projet pour notre exemple).
 
 ## Calcul du hors projet à répartir 
+
 Le hors projet est réparti entre les chantiers qui génèrent des recettes (jours vendus, hors chantiers neutres). La masse totale du hors projet estimée en début d’année (en principe 20 jours par chef de projet + sous traitance éventuellement) est répartie sur le nombre de jours vendables (en principe 183 jours par chef de projet). 
 
-Calcul du nombre de jours vendables 
+## Calcul du nombre de jours vendables 
+
 Les jours vendables sont estimés à 183 par personnel productif (chef de projet, expert projet, assistant projet) sur la base d’1 ETP temps plein (sont exclus les chantiers neutres (ex:ORU)). Ils correspondent à (toujours dans notre exemple): 
 	
 Nombre de jours année : 	365
