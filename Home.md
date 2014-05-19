@@ -219,3 +219,35 @@ La vue réelle reflète la totalité des dépenses et impute sur la recette la p
  <td colspan="6" align="right">- 1820 €</td>
 <tr>
 </table>
+
+# Ecart entre Vue projet et vue réelle
+
+Le décalage entre la vue projet et la vue réelle a une conséquence sur l’utilisation des fonds et doit par conséquent faire l’objet d’un arbitrage avec le financeur. En effet, si le solde est positif en vue projet, et négatif en vue réel (comme dans notre exemple), le financeur devra autoriser l’utilisation du bénéfice pour absorber le déficit (ou une partie) ou requalifier ce solde positif vers un autre projet…
+
+Par conséquent, il est très important d’obtenir la liste des projets dont le solde est positif en vue projet et négatif en vue réelle pour lancer la négociation avec le financeur.
+→Chantier/Ecart Projet vs Réel
+
+# Recettes
+
+Au-delà du statut prévisionnel/réel, nous devons ajouter également (« à valider ») pour des recettes qui n’auraient pas encore de convention ou d’accord suffisant pour engager de façon certaine une recette réelle.
+
+Par conséquent, nous devons lors de la création des CR ou des recettes offrir un scénario supplémentaire.
+
+De plus, nous devons afficher la liste des chantiers ayant des recettes « à valider » afin de pouvoir suivre l’ensemble des chantiers impacté.
+→Chantier/R à valider
+
+# Pôle neutre / hors mode financement projet
+
+La participation au fonctionnement selon la clef de répartition est directement mise en recette sur le chantier de fonctionnement. Grâce à la cartouche de restriction, nous pouvons obtenir une vision financière sur une période. Par exemple, la situation au 30 juin donnera pratiquement la moitié de la somme.
+
+Concernant les salaires, le suivi de l’activité rend également bien compte de la situation financière si nous prenons bien garde de diviser la masse salariale sur le nombre de jours total que nous pouvons coter dans l’activité.
+
+Avec ces deux postulats, nous pouvons suivre ces fonctions/pôles neutres du GCS. 
+
+# Suivi des fonds dédiés
+
+Dans la nature des recettes nous pouvons ajouter une information entre dollars $H2007$ par exemple qui permettra dans les tableaux de bord de comptabiliser les sommes associées à ce type de fond. Vous avez ainsi toute la lattitude pour suivre des enveloppes...
+
+→Tableaux de bord/fonds dédiés, donne la liste des projets par fond dédié avec la somme utilisée et la somme totale consommée.
+
+
