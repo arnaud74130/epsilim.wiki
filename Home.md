@@ -33,7 +33,7 @@ Ce chantier doit être identifié. En effet, l’activité sur ce chantier ne cr
 
 Même principe que le chantier de fonctionnement l’activité ne génère pas de recette et la taxe hors projet n’est pas ajoutée.
 
-## Chantiers neutres (GRC/ORU/…)
+## Chantiers neutres (ORU/…)
 
 Le système permet de prendre en compte ce type de chantier en répartissant sur le nombre de jours total (et non les jours de production) la recette associée.
 Le personnel de ces groupes aura une taxe fonctionnement de 0 et une taxe commerciale également nulle. Ainsi, on peut combiner un financement projet et maintenir des fonctions/pôles neutres au sein du GCS à travers un même logiciel. Cette combinaison permet d’obtenir la situation financière globale du GCS.
@@ -67,7 +67,7 @@ Le fonctionnement est réparti entre les chantiers qui génèrent des recettes (
 Le hors projet est réparti entre les chantiers qui génèrent des recettes (jours vendus, hors chantiers neutres). La masse totale du hors projet estimée en début d’année (en principe 20 jours par chef de projet + sous traitance éventuellement) est répartie sur le nombre de jours vendables (en principe 183 jours par chef de projet). 
 
 Calcul du nombre de jours vendables 
-Les jours vendables sont estimés à 183 par personnel productif (chef de projet, expert projet, assistant projet) sur la base d’1 ETP temps plein (sont exclus ORU, GRC, Culture, OMEDIT). Ils correspondent à (toujours dans notre exemple): 
+Les jours vendables sont estimés à 183 par personnel productif (chef de projet, expert projet, assistant projet) sur la base d’1 ETP temps plein (sont exclus les chantiers neutres (ex:ORU)). Ils correspondent à (toujours dans notre exemple): 
 	
 Nombre de jours année : 	365
 -	Nombre de jours we	104
@@ -111,7 +111,7 @@ J=183
 
 Le coef engendre le temps et donc la somme pour les actions hors projet. Dans notre exemple, il reste 10%. 
 
-Ce calcul n’est pas valable pour les pôles neutres (GRC/ORU/ … ) . La recette est répartie sur l’ensemble des jours travaillés de l’année.
+Ce calcul n’est pas valable pour les pôles neutres (ORU/ … ) . La recette est répartie sur l’ensemble des jours travaillés de l’année.
 
 ## Régularisation
 
