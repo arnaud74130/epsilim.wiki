@@ -102,3 +102,34 @@ Chaque jour vendu finance les trois éléments suivants :
 
 ![billet](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/billet.png)
 
+## Jours de production
+
+Nombre de jours total – congés - … *coef = J
+Coef : taux non facturable (préparation des projets, etc.)
+Pour EPSILIM , coef = 0.9
+J=183
+
+Le coef engendre le temps et donc la somme pour les actions hors projet. Dans notre exemple, il reste 10%. 
+
+Ce calcul n’est pas valable pour les pôles neutres (GRC/ORU/ … ) . La recette est répartie sur l’ensemble des jours travaillés de l’année.
+
+## Régularisation
+
+Coût réel, coût de fonctionnement sont des estimations projetées sur un nombre de jours. Par conséquent, lors des situations comptables intermédiaires (30/06 et 31/12), nous devons effectuer une régularisation.
+A ce titre, une charge/recette de type régularisation doit être créée.
+
+# Charges/recettes
+
+Indicées sur l’activité. L’ajout d’un chantier dans l’activité génère charges et recettes :
+
+![activite](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/activite.png)
+
+## Vue projet
+
+Prenons l’exemple d’un projet (PROJET X) de 10j, vendu à 500€ (hors investissement/sous-traitance géré à l’euro, l’euro).
+
+* Paramètre de la personne :
+  * Coût : 500 €
+  * Coût réel : 432 €
+  * Taxe fonctionnement : 200€
+  * Taxe Hors projet : 50€
