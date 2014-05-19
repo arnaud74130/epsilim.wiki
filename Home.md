@@ -126,7 +126,7 @@ Indicées sur l’activité. L’ajout d’un chantier dans l’activité génè
 
 ## Vue projet
 
-Prenons l’exemple d’un projet (PROJET X) de 10j, vendu à 500€ (hors investissement/sous-traitance géré à l’euro, l’euro).
+Prenons l’exemple d’un projet (PROJET X) de 10j, vendu à 500€ (hors investissement/sous-traitance géré à l’euro, l’euro par le financeur, dans notre cas, 3000 € investissement et 1500€ de sous-traitance) et dont vous avez pu facturer à l'ARS les 10j.
 
 * Paramètre de la personne :
   * Coût : 500 €
@@ -145,6 +145,23 @@ Prenons l’exemple d’un projet (PROJET X) de 10j, vendu à 500€ (hors inves
  <td>10*500€</td>
  <td>Projet</td>
  <td>10*500€</td>
- <td></td>
+ <td> 0</td>
 </tr>
+<tr>
+ <td>Investissement</td>
+ <td> 3000 € </td>
+ <td>Investissement</td>
+ <td>3 000 € </td>
+ <td> 0 </td>
+</tr>
+<tr>
+ <td>Sous-traitance</td>
+ <td> 1 500 €</td>
+ <td>Sous-traitance</td>
+ <td>1 500 € </td>
+ <td> 0 €</td>
+</tr>
+<tr>
+ <td colspan="6">0 €</td>
+<tr>
 </table>
