@@ -116,20 +116,20 @@ La vue réelle reflète la totalité des dépenses et impute sur la recette la p
 
 ![chantiers](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/chantiers.png)
 
-## Chantiers projet
+* Chantiers projet
 
 Ces chantiers correspondent à la vue analytique de la comptabilité. Ils sont liés à l’activité et permettent la génération des charges et des recettes.
 L’activité génère la création d’une charge et l’autorisation de prélèvement de la recette.
 
-## Fonctionnement
+* Chantiers de Fonctionnement
 
 Ce chantier doit être identifié. En effet, l’activité sur ce chantier ne crée pas de recette et la taxe fonctionnement n’est pas ajoutée. 
 
-## Hors projet (commercial/formation)
+* Chantiers Hors projet (commercial/formation)
 
 Même principe que le chantier de fonctionnement l’activité ne génère pas de recette et la taxe hors projet n’est pas ajoutée.
 
-## Chantiers neutres (ORU/…)
+* Chantiers neutres (ORU/…)
 
 Le système permet de prendre en compte ce type de chantier en répartissant sur le nombre de jours total (et non les jours de production) la recette associée.
 Le personnel de ces groupes aura une taxe fonctionnement de 0 et une taxe commerciale également nulle. Ainsi, on peut combiner un financement projet et maintenir des fonctions/pôles neutres au sein du GCS à travers un même logiciel. Cette combinaison permet d’obtenir la situation financière globale du GCS.
