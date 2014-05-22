@@ -51,6 +51,9 @@ Remarque : on considère que sur 203 jours travaillables, un chef de projet cons
 ## Activité
 Chaque salarié complète le formulaire "activité". Il doit renseigner chaque jour le chantier sur lequel il a travaillé et le détail peut aller jusqu'au 1/4 de journée. L'affectation d'1 jour d'activité sur un chantier génère une charge et éventuellement une recette dans le chantier correspondant. 
 
+![activite](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/activite.png)
+
+
 # Chantiers
 
 ![chantiers](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/chantiers.png)
@@ -77,6 +80,7 @@ Le personnel de ces groupes aura une contribution au fonctionnement de 0 et une 
 Les recettes de « fonctionnement » issues de ces chantiers neutres sont directement affectées en début d’année (en fonction des budgets validés) au chantier de fonctionnement. 
 
 * Chantiers de type "congés" 
+
 Le chantier de type "congés" existe uniquement pour compléter l'activité. Ce chantier n'est pas valorisé en € puisque cette charge est déjà comprime dans le "cout réel". 
 
 # Calcul des contributions Fonctionnement et Hors Projet
@@ -95,41 +99,36 @@ Le hors projet est réparti entre les chantiers projet (hors chantiers neutres).
 
 ## Exemple 
 
-Hypothèses : Un GCS a 100 000€ de charges de fonctionnement prévues pour l'année N. Il a 2 ETP chef de projet dont le cout réel annuel est 20 000€ chacun. Le GCS héberge une "mission" qui participe à ses charges de fonctionnement à hauteur de 5k€ par an. Le nombre de jours travaillables est 203. le nombre de jours vendables est 183.
+Hypothèses : Un GCS a 100 000€ de charges de fonctionnement prévues pour l'année N. Il a 2 ETP chef de projet dont le cout réel annuel est 20 000€ chacun. Le GCS héberge une "mission" qui participe à ses charges de fonctionnement à hauteur de 5000€ par an. Le nombre de jours travaillables est 203. le nombre de jours vendables est 183.
 
 1) il faut calculer le montant de charges hors projet à répartir soit : ((cout réel annuel / 203)*(203-183))*nombre d'ETP
+
 Charge de hors projet à répartir =(20 000€ /203)*20*2 = 3 941€
 
 2) il faut calculer le montant de fonctionnement à répartir soit : fonctionnement année N - participation des chantiers "mission" 
+
 Charge de fonctionnement à répartir = 100 000€ - 5 000€ = 95 000€
 
 3) calcul des contributions
 * Contribution Hors Projet = charge hors projet à répartir / (nombre de jours vendables*nombre ETP) = 3941€/366 = 10.77€
 
-* Contribution Fonctionnement = charge fonctionnement à répartir / (nombre de jours vendables*nombre ETP) = 95k€/366 = 259.56k€
-
-
-# Charges/recettes
-
-Indicées sur l’activité. L’ajout d’un chantier dans l’activité génère charges et recettes :
-
-![activite](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/activite.png)
+* Contribution Fonctionnement = charge fonctionnement à répartir / (nombre de jours vendables*nombre ETP) = 95 000€/366 = 259.56€
 
 
 # Vues
 
 Deux vues sont proposées: une vue projet/financeur et une vue réelle :
 
-La vue projet/financeur est la vue du chef de projet en adéquation avec le financeur (accord sur un coût journalier d’un profil, négociation sur des charges, etc.) 
+La vue projet/financeur est la vue du chef de projet en adéquation avec le financeur (accord sur un tarif de vente, négociation sur des charges, etc.) 
 
 La vue réelle intègre sans négociation la situation réelle du projet.
 
 ## Vue projet
 
-Prenons l’exemple d’un projet (PROJET X) de 10j, vendu à 500€ (hors investissement/sous-traitance géré à l’euro, l’euro par le financeur, dans notre cas, 3000 € investissement et 1500€ de sous-traitance) et dont vous avez pu facturer à l'ARS les 10j.
+Prenons l’exemple d’un projet (PROJET X) de 10j, vendu à 500€ (hors investissement/sous-traitance géré à l’euro, l’euro par le financeur, dans notre cas, 3000 € investissement et 1500€ de sous-traitance).
 
 * Paramètre de la personne :
-  * Coût : 500 €
+  * Tarif de vente : 500 €
   * Coût réel : 432 €
   * Taxe fonctionnement : 200€
   * Taxe Hors projet : 50€
@@ -222,37 +221,30 @@ La vue réelle reflète la totalité des dépenses et impute sur la recette la p
 
 ## Ecart entre Vue projet et vue réelle
 
-Le décalage entre la vue projet et la vue réelle a une conséquence sur l’utilisation des fonds et doit par conséquent faire l’objet d’un arbitrage avec le financeur. En effet, si le solde est positif en vue projet, et négatif en vue réel (comme dans notre exemple), le financeur devra autoriser l’utilisation du bénéfice pour absorber le déficit (ou une partie) ou requalifier ce solde positif vers un autre projet…
+Le décalage entre la vue projet et la vue réelle a une conséquence sur l’utilisation des fonds et doit par conséquent faire l’objet d’un arbitrage avec le financeur. En effet, si le solde est positif en vue projet, et négatif en vue réelle (comme dans notre exemple), le financeur devra autoriser l’utilisation du bénéfice pour absorber le déficit (ou une partie) ou requalifier ce solde positif vers un autre projet.
 
 Par conséquent, il est très important d’obtenir la liste des projets dont le solde est positif en vue projet et négatif en vue réelle pour lancer la négociation avec le financeur.
 →Chantier/Ecart Projet vs Réel
 
 # Recettes
 
-Au-delà du statut prévisionnel/réel, nous devons ajouter également (« à valider ») pour des recettes qui n’auraient pas encore de convention ou d’accord suffisant pour engager de façon certaine une recette réelle.
+Au-delà du statut prévisionnel/réel, nous devons ajouter également le statut "à valider" pour des recettes qui n’auraient pas encore de convention ou d’accord suffisant pour engager de façon certaine une recette réelle.
 
-Par conséquent, nous devons lors de la création des CR ou des recettes offrir un scénario supplémentaire.
+Par conséquent, nous devons lors de la création des recettes offrir un scénario supplémentaire.
 
-De plus, nous devons afficher la liste des chantiers ayant des recettes « à valider » afin de pouvoir suivre l’ensemble des chantiers impacté.
+De plus, nous devons afficher la liste des chantiers ayant des recettes « à valider » afin de pouvoir suivre l’ensemble des chantiers impactés.
 →Chantier/R à valider
 
-# Pôle neutre / hors mode financement projet
 
-La participation au fonctionnement selon la clef de répartition est directement mise en recette sur le chantier de fonctionnement. Grâce à la cartouche de restriction, nous pouvons obtenir une vision financière sur une période. Par exemple, la situation au 30 juin donnera pratiquement la moitié de la somme.
-
-Concernant les salaires, le suivi de l’activité rend également bien compte de la situation financière si nous prenons bien garde de diviser la masse salariale sur le nombre de jours total que nous pouvons coter dans l’activité.
-
-Avec ces deux postulats, nous pouvons suivre ces fonctions/pôles neutres du GCS. 
-
-
-## Régularisation
+# Régularisation
 
 Coût réel, coût de fonctionnement sont des estimations projetées sur un nombre de jours. Par conséquent, lors des situations comptables intermédiaires (30/06 et 31/12), nous devons effectuer une régularisation.
 A ce titre, une charge/recette de type régularisation doit être créée.
 
+
 # Suivi des fonds dédiés
 
-Dans la nature des recettes nous pouvons ajouter une information entre dollars $H2007$ par exemple qui permettra dans les tableaux de bord de comptabiliser les sommes associées à ce type de fond. Vous avez ainsi toute la lattitude pour suivre des enveloppes...
+Dans la nature des recettes nous pouvons ajouter une information entre dollars ($H2007$" par exemple) qui permettra dans les tableaux de bord de comptabiliser les sommes associées à ce type de fonds et ainsi permettre de suivre une enveloppe. 
 
 →Tableaux de bord/fonds dédiés, donne la liste des projets par fond dédié avec la somme utilisée et la somme totale consommée.
 
