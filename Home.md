@@ -30,6 +30,8 @@ Chaque jour vendu finance les trois éléments suivants :
 
 ![billet](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/billet.png)
 
+Ce montant est le coût complet d'une personne par jour "travaillable".
+
 ## Calcul du nombre de jours travaillables / vendables 
 
 Ci-dessous un exemple, à vous de l'adapter en fonction de votre situation sociale.
