@@ -1,3 +1,5 @@
+![presentation](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/presentation.png)
+
 # Introduction
 
 Le présent document décrit les principes mis en place pour suivre financièrement un GCS ainsi que le logiciel qui en découle. Ce système n’est pas une approche comptable, mais bien un suivi financier. Le rapprochement entre les 2 approches se fait lors des situations intermédiaires (mi-exercice par exemple).
