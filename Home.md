@@ -33,21 +33,23 @@ Chaque jour vendu finance les trois éléments suivants :
 Les jours vendables sont estimés à 183 par personnel productif (chef de projet, expert projet, assistant projet) sur la base d’1 ETP temps plein. Ils correspondent à : 
 	
 Nombre de jours année : 	365
--	Nombre de jours we	104
--	Nombre de jours fériés	10
--	Nombre de jours CA	25
--	Nombre de jours RTT	18
--	Nombre de fractionnés	2
--	Nombres de CA cadre	3
+-	- Nombre de jours we	104
+-	- Nombre de jours fériés 10
+-	- Nombre de jours CA	25
+-	- Nombre de jours RTT	18
+-	- Nombre de fractionnés	2
+-	- Nombres de CA cadre	3
 
-TOTAL jours travaillables	: 203 jours 
+= TOTAL jours travaillables	: 203 jours
+
 x Taux d'occupation projet	: 90%
-TOTAL jours vendables	: 183	
+
+= TOTAL jours vendables	: 183	
 	
 Remarque : on considère que sur 203 jours travaillables, un chef de projet consacre 20 jours (soit 90%) au "hors projet" c'est à dire aux formations, veille, participation à des congrès... qui ne peuvent pas directement être affectés à un chantier projet en particulier.
 
 ## Activité
-Chaque salarié complète le formulaire "activité". Il doit renseigner chaque jour le chantier sur lequel il a travaillé et le détail peut aller jusqu'au 1/4 de journée. L'affectation d'1 jour d'activité sur un chantier génère une charge et éventuelle une recette dans le chantier correspondant. 
+Chaque salarié complète le formulaire "activité". Il doit renseigner chaque jour le chantier sur lequel il a travaillé et le détail peut aller jusqu'au 1/4 de journée. L'affectation d'1 jour d'activité sur un chantier génère une charge et éventuellement une recette dans le chantier correspondant. 
 
 # Chantiers
 
@@ -68,9 +70,9 @@ Même principe que le chantier de fonctionnement : l’activité ne génère pas
 
 * Chantiers de type "mission" (ORU/…)
 
-le chantier de type "mission" est un chantier qui est financé par un organisme externe (ARS) à l'euro l'euro (remboursement de charge). Pour ces missions, un budget en début d'année permet d'anticiper le montant de charges directes (salaires, sous-traitance) et indirectes (fonctionnement) à rembourser par le financeur. En fin d'exercie comptable, ces chantiers "mission" sont à l'équilibre. 
-Le système permet de prendre en compte ce type de chantier en répartissant sur le nombre de jours total (et non les jours de production) la recette associée.
-Le personnel de ces groupes aura une contribution au fonctionnement de 0 et une contribution hors projet également nulle. Ainsi, on peut combiner un financement projet et maintenir des fonctions/pôles neutres au sein du GCS à travers un même logiciel. Cette combinaison permet d’obtenir la situation financière globale du GCS.
+Le chantier de type "mission" est un chantier qui est financé par un organisme externe (ARS) à l'euro l'euro (remboursement de charge). Pour ces missions, un budget en début d'année permet d'anticiper le montant de charges directes (salaires, sous-traitance) et indirectes (fonctionnement) à rembourser par le financeur. En fin d'exercie comptable, ces chantiers "mission" sont à l'équilibre. 
+Le système permet de prendre en compte ce type de chantier en répartissant sur le nombre de jours travaillables (et non les jours vendables) la recette associée.
+Le personnel de ces groupes aura une contribution au fonctionnement de 0 et une contribution hors projet de 0. Ainsi, on peut combiner un financement projet et maintenir des fonctions/pôles neutres au sein du même GCS et à travers un même logiciel. Cette combinaison permet d’obtenir la situation financière globale du GCS.
 
 Les recettes de « fonctionnement » issues de ces chantiers neutres sont directement affectées en début d’année (en fonction des budgets validés) au chantier de fonctionnement. 
 
@@ -86,7 +88,18 @@ Le fonctionnement est réparti entre les chantiers projet (hors chantiers missio
 
 Le hors projet est réparti entre les chantiers projet (hors chantiers neutres). La masse totale du hors projet estimée en début d’année (en principe 20 jours par chef de projet + sous traitance éventuellement) est répartie sur le nombre de jours vendables (cf calcul du nombre de jours vendables). 
 
+* Exemple 
+Hypothèses : Un GCS a 100 000€ de charges de fonctionnement prévues pour l'année N. Il a 2 ETP chef de projet dont le cout réel annuel est 20 000€ chacun. Le GCS héberge une "mission" qui participe à ses charges de fonctionnement à hauteur de 5k€ par an. Le nombre de jours travaillables est 203. le nombre de jours vendables est 183.
 
+1) il faut calculer le montant de charges hors projet à répartir soit : ((cout réel annuel / 203)*(203-183))*nombre d'ETP
+Charge de hors projet à répartir =(20 000€ /203)*20*2 = 3 941€
+
+2) il faut calculer le montant de fonctionnement à répartir soit : fonctionnement année N - participation des chantiers "mission" 
+Charge de fonctionnement à répartir = 100 000€ - 5 000€ = 95 000€
+
+3) calcul des contributions : 
+Contribution Hors Projet = charge hors projet à répartir / (nombre de jours vendables*nombre ETP) = 3941€/366 = 10.77€
+Contribution Fonctionnement = charge fonctionnement à répartir / (nombre de jours vendables*nombre ETP) = 95k€/366 = 259.56k€
 
 # Charges/recettes
 
