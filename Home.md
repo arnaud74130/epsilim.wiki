@@ -9,6 +9,101 @@ Le logiciel permet pour l’ensemble des indicateurs financiers (Charges, recett
 
 ![periode](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/periode.png)
 
+# Personnel
+
+## Charges : Coûts/contribution
+Une personne à plusieurs paramètres :
+
+* Tarif de vente : Valeur globale définie en interne ou avec le financeur et qui doit absorber l’ensemble Salaire et fonctionnement de la structure
+
+* Coût réel : salaire total de la personne (calculé par le cabinet comptable, il intègre salaires, charges fiscales et sociale, charges patronales, les congés payés, tickets restaurant...) divisé par le nombre de jours travaillables (cf calcul du nombre de jour vendables et travaillables). La valeur obtenue est le cout journalier réel de la personne. 
+
+* Contribution au fonctionnement (cf calcul de la contribution au fonctionnement) 
+
+* Contribution au hors projet (cf calcul de la contribution au hors projet)
+
+## Recettes 
+
+Chaque jour vendu finance les trois éléments suivants : 
+
+![billet](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/billet.png)
+
+## Jours de production
+
+Nombre de jours total – congés - … *coef = J
+Coef : taux non facturable (préparation des projets, etc.)
+Pour EPSILIM , coef = 0.9
+J=183
+
+Le coef engendre le temps et donc la somme pour les actions hors projet. Dans notre exemple, il reste 10%. 
+
+Ce calcul n’est pas valable pour les pôles neutres (ORU/ … ) . La recette est répartie sur l’ensemble des jours travaillés de l’année.
+
+
+
+# Chantiers
+
+![chantiers](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/chantiers.png)
+
+* Chantiers de type "projet"
+
+Ces chantiers correspondent à la vue analytique de la comptabilité. Ils sont liés à l’activité et permettent la génération des charges et des recettes.
+L’activité génère la création d’une charge et l’autorisation de prélèvement de la recette.
+
+* Chantiers de type "fonctionnement"
+
+Ce chantier doit être identifié. En effet, l’activité sur ce chantier ne crée pas de recette et la taxe fonctionnement n’est pas ajoutée. 
+
+* Chantiers de type "hors projet" (commercial/formation)
+
+Même principe que le chantier de fonctionnement : l’activité ne génère pas de recette et la taxe hors projet n’est pas ajoutée.
+
+* Chantiers de type "mission" (ORU/…)
+
+le chantier de type "mission" est un chantier qui est financé par un organisme externe (ARS) à l'euro l'euro (remboursement de charge). Pour ces missions, un budget en début d'année permet d'anticiper le montant de charges directes (salaires, sous-traitance) et indirectes (fonctionnement) à rembourser par le financeur. En fin d'exercie comptable, ces chantiers "mission" sont à l'équilibre. 
+Le système permet de prendre en compte ce type de chantier en répartissant sur le nombre de jours total (et non les jours de production) la recette associée.
+Le personnel de ces groupes aura une contribution au fonctionnement de 0 et une contribution hors projet également nulle. Ainsi, on peut combiner un financement projet et maintenir des fonctions/pôles neutres au sein du GCS à travers un même logiciel. Cette combinaison permet d’obtenir la situation financière globale du GCS.
+
+Les recettes de « fonctionnement » issues de ces chantiers neutres sont directement affectées en début d’année (en fonction des budgets validés) au chantier de fonctionnement. 
+
+# Calcul des contributions Fonctionnement et Hors Projet
+
+* Chantiers "mission"
+Les contributions au fonctionnement pour les chantiers de type "mission" sont directement affectées en début d’année (en fonction des budgets validés) au chantier de fonctionnement. Le personnel affecté à ces chantiers a une contribution au fonctionnement égal à 0.
+
+* Calcul du fonctionnement à répartir 
+Le fonctionnement est réparti entre les chantiers projet (hors chantiers mission). La masse totale du fonctionnement estimée en début d’année est répartie sur le nombre de jours vendables (cf calcul du nombre de jours vendables).
+
+* Calcul du hors projet à répartir 
+
+Le hors projet est réparti entre les chantiers projet (hors chantiers neutres). La masse totale du hors projet estimée en début d’année (en principe 20 jours par chef de projet + sous traitance éventuellement) est répartie sur le nombre de jours vendables (cf calcul du nombre de jours vendables). 
+
+## Calcul du nombre de jours vendables 
+
+Les jours vendables sont estimés à 183 par personnel productif (chef de projet, expert projet, assistant projet) sur la base d’1 ETP temps plein. Ils correspondent à : 
+	
+Nombre de jours année : 	365
+-	Nombre de jours we	104
+-	Nombre de jours fériés	10
+-	Nombre de jours CA	25
+-	Nombre de jours RTT	18
+-	Nombre de fractionnés	2
+-	Nombres de CA cadre	3
+
+Soit TOTAL jours travaillables	: 203 jours 
+x Taux d'occupation projet	: 90%
+TOTAL jours vendables	: 183	
+	
+Remarque : on considère que sur 203 jours travaillables, un chef de projet consacre 20 jours (soit 90%) au "hors projet" c'est à dire aux formations, veille, participation à des congrès... qui ne peuvent pas directement être affectés à un chantier projet en particulier.
+
+
+# Charges/recettes
+
+Indicées sur l’activité. L’ajout d’un chantier dans l’activité génère charges et recettes :
+
+![activite](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/activite.png)
+
+
 # Vues
 
 Deux vues sont proposées: une vue projet/financeur et une vue réelle :
@@ -16,6 +111,7 @@ Deux vues sont proposées: une vue projet/financeur et une vue réelle :
 La vue projet/financeur est la vue du chef de projet en adéquation avec le financeur (accord sur un coût journalier d’un profil, négociation sur des charges, etc.) 
 
 La vue réelle intègre sans négociation la situation réelle du projet.
+
 ## Vue projet
 
 Prenons l’exemple d’un projet (PROJET X) de 10j, vendu à 500€ (hors investissement/sous-traitance géré à l’euro, l’euro par le financeur, dans notre cas, 3000 € investissement et 1500€ de sous-traitance) et dont vous avez pu facturer à l'ARS les 10j.
@@ -112,119 +208,7 @@ La vue réelle reflète la totalité des dépenses et impute sur la recette la p
 <tr>
 </table>
 
-# Chantiers
-
-![chantiers](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/chantiers.png)
-
-* Chantiers projet
-
-Ces chantiers correspondent à la vue analytique de la comptabilité. Ils sont liés à l’activité et permettent la génération des charges et des recettes.
-L’activité génère la création d’une charge et l’autorisation de prélèvement de la recette.
-
-* Chantiers de Fonctionnement
-
-Ce chantier doit être identifié. En effet, l’activité sur ce chantier ne crée pas de recette et la taxe fonctionnement n’est pas ajoutée. 
-
-* Chantiers Hors projet (commercial/formation)
-
-Même principe que le chantier de fonctionnement l’activité ne génère pas de recette et la taxe hors projet n’est pas ajoutée.
-
-* Chantiers neutres (ORU/…)
-
-Le système permet de prendre en compte ce type de chantier en répartissant sur le nombre de jours total (et non les jours de production) la recette associée.
-Le personnel de ces groupes aura une taxe fonctionnement de 0 et une taxe commerciale également nulle. Ainsi, on peut combiner un financement projet et maintenir des fonctions/pôles neutres au sein du GCS à travers un même logiciel. Cette combinaison permet d’obtenir la situation financière globale du GCS.
-
-Les recettes de « fonctionnement » issues de ces chantiers neutres sont directement affectées en début d’année (en fonction des budgets validés) au chantier de fonctionnement. 
-
-# Fonctionnement et Hors Projet
-
-## Calcul des taxes
-Voir la section sur le Personnel
-Chantier
-L’activité sur ces chantiers ne génère pas de recettes ! Les recettes sont perçues par les chantiers projet.
-
-## Chantiers neutres
-Les recettes de « fonctionnement » issues de ces chantiers neutres sont directement affectées en début d’année (en fonction des budgets validés) au chantier de fonctionnement. Le personnel affecté à ces chantiers à une taxe de fonctionnement égal à 0.
-
-## Clef de répartition pour les pôles neutres
-Ces clefs permettent de répartir sur les différents pôles/fonctions la charge de fonctionnement. Le reste devra être absorbé par les projets grâce à la taxe fonctionnement par journée travaillée.
-
-## Locaux et associés
-Clef = surface utile et prorata sur la totalité
-EDF, etc..
-
-## Personnel et autres types de charges
-Clef = Nombre d’ETP
-
-## Calcul du fonctionnement à répartir 
-Le fonctionnement est réparti entre les chantiers qui génèrent des recettes (jours vendus, hors chantiers neutres). La masse totale du fonctionnement estimée en début d’année est répartie sur le nombre de jours vendables (en principe 183 jours par chef de projet pour notre exemple).
-
-## Calcul du hors projet à répartir 
-
-Le hors projet est réparti entre les chantiers qui génèrent des recettes (jours vendus, hors chantiers neutres). La masse totale du hors projet estimée en début d’année (en principe 20 jours par chef de projet + sous traitance éventuellement) est répartie sur le nombre de jours vendables (en principe 183 jours par chef de projet). 
-
-## Calcul du nombre de jours vendables 
-
-Les jours vendables sont estimés à 183 par personnel productif (chef de projet, expert projet, assistant projet) sur la base d’1 ETP temps plein (sont exclus les chantiers neutres (ex:ORU)). Ils correspondent à (toujours dans notre exemple): 
-	
-Nombre de jours année : 	365
--	Nombre de jours we	104
--	Nombre de jours fériés	10
--	Nombre de jours CA	25
--	Nombre de jours RTT	18
--	Nombre de fractionnés	2
--	Nombres de CA cadre	3
-
-Soit TOTAL jours travaillés	203 jours x Taux d'occupation projet	0,9 =
-
-Soit TOTAL jours vendables	183	
-	
- 
-En 2013, le nombre de jours vendables (vendus) a été calculé au réel à postériori pour le calcul des situations. 
-
-# Personnel
-
-## Coûts/taxes
-Une personne à plusieurs paramètres :
-
-* Coût : Valeur globale qui doit absorber l’ensemble Salaire et fonctionnement de la structure
-
-* Coût réel : salaire total de la personne par jour travaillable (203). Cette valeur est obtenue par le cabinet comptable à la fin de l’année et permet de définir un coût journalier.
-
-Coût de fonctionnement (Taxe fonctionnement) : Nous établissons le montant estimé du fonctionnement pour l’année que nous répartissons sur les jours vendables (183 en principe mais en 2013, prise en compte des éléments réels).
-
-Hors projet (Taxe hors projet) : si 90% des jours de production sont utilisés pour absorber le fonctionnement il reste donc 10% des jours pour des missions hors des projets (actions commerciales, formation).  Il faut donc évaluer ce coût et le répartir sur les jours vendables (183 en principe mais en 2013, prise en compte des éléments réels).
-
-## Recettes 
-
-Chaque jour vendu finance les trois éléments suivants : 
-
-![billet](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/billet.png)
-
-## Jours de production
-
-Nombre de jours total – congés - … *coef = J
-Coef : taux non facturable (préparation des projets, etc.)
-Pour EPSILIM , coef = 0.9
-J=183
-
-Le coef engendre le temps et donc la somme pour les actions hors projet. Dans notre exemple, il reste 10%. 
-
-Ce calcul n’est pas valable pour les pôles neutres (ORU/ … ) . La recette est répartie sur l’ensemble des jours travaillés de l’année.
-
-## Régularisation
-
-Coût réel, coût de fonctionnement sont des estimations projetées sur un nombre de jours. Par conséquent, lors des situations comptables intermédiaires (30/06 et 31/12), nous devons effectuer une régularisation.
-A ce titre, une charge/recette de type régularisation doit être créée.
-
-# Charges/recettes
-
-Indicées sur l’activité. L’ajout d’un chantier dans l’activité génère charges et recettes :
-
-![activite](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/activite.png)
-
-
-# Ecart entre Vue projet et vue réelle
+## Ecart entre Vue projet et vue réelle
 
 Le décalage entre la vue projet et la vue réelle a une conséquence sur l’utilisation des fonds et doit par conséquent faire l’objet d’un arbitrage avec le financeur. En effet, si le solde est positif en vue projet, et négatif en vue réel (comme dans notre exemple), le financeur devra autoriser l’utilisation du bénéfice pour absorber le déficit (ou une partie) ou requalifier ce solde positif vers un autre projet…
 
@@ -247,6 +231,12 @@ La participation au fonctionnement selon la clef de répartition est directement
 Concernant les salaires, le suivi de l’activité rend également bien compte de la situation financière si nous prenons bien garde de diviser la masse salariale sur le nombre de jours total que nous pouvons coter dans l’activité.
 
 Avec ces deux postulats, nous pouvons suivre ces fonctions/pôles neutres du GCS. 
+
+
+## Régularisation
+
+Coût réel, coût de fonctionnement sont des estimations projetées sur un nombre de jours. Par conséquent, lors des situations comptables intermédiaires (30/06 et 31/12), nous devons effectuer une régularisation.
+A ce titre, une charge/recette de type régularisation doit être créée.
 
 # Suivi des fonds dédiés
 
