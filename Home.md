@@ -32,6 +32,8 @@ Chaque jour vendu finance les trois éléments suivants :
 
 ## Calcul du nombre de jours travaillables / vendables 
 
+Ci-dessous un exemple, à vous de l'adapter en fonction de votre situation sociale.
+
 Les jours vendables sont estimés à 183 par personnel productif (chef de projet, expert projet, assistant projet) sur la base d’1 ETP temps plein. Ils correspondent à : 
 	
 Nombre de jours année : 	365
