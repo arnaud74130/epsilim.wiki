@@ -100,9 +100,11 @@ Charge de hors projet à répartir =(20 000€ /203)*20*2 = 3 941€
 2) il faut calculer le montant de fonctionnement à répartir soit : fonctionnement année N - participation des chantiers "mission" 
 Charge de fonctionnement à répartir = 100 000€ - 5 000€ = 95 000€
 
-3) calcul des contributions : 
-Contribution Hors Projet = charge hors projet à répartir / (nombre de jours vendables*nombre ETP) = 3941€/366 = 10.77€
-Contribution Fonctionnement = charge fonctionnement à répartir / (nombre de jours vendables*nombre ETP) = 95k€/366 = 259.56k€
+3) calcul des contributions
+* Contribution Hors Projet = charge hors projet à répartir / (nombre de jours vendables*nombre ETP) = 3941€/366 = 10.77€
+
+* Contribution Fonctionnement = charge fonctionnement à répartir / (nombre de jours vendables*nombre ETP) = 95k€/366 = 259.56k€
+
 
 # Charges/recettes
 
