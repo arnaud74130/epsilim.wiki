@@ -59,6 +59,7 @@ Chaque salarié complète le formulaire "activité". Il doit renseigner chaque j
 
 ![activite](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/activite.png)
 
+En effet, les chantiers de fonctionnement ou hors-projet recoivent des recettes lorsqu'on a de l'activité sur un chantier projet. C'est la contribution attribuée au fonctionnement qui permet de connaitre le montant de la recette.
 
 # Chantiers
 
