@@ -28,18 +28,26 @@ Chaque jour vendu finance les trois éléments suivants :
 
 ![billet](https://github.com/arnaud74130/epsilim/raw/master/data/wiki/billet.png)
 
-## Jours de production
+## Calcul du nombre de jours travaillables / vendables 
 
-Nombre de jours total – congés - … *coef = J
-Coef : taux non facturable (préparation des projets, etc.)
-Pour EPSILIM , coef = 0.9
-J=183
+Les jours vendables sont estimés à 183 par personnel productif (chef de projet, expert projet, assistant projet) sur la base d’1 ETP temps plein. Ils correspondent à : 
+	
+Nombre de jours année : 	365
+-	Nombre de jours we	104
+-	Nombre de jours fériés	10
+-	Nombre de jours CA	25
+-	Nombre de jours RTT	18
+-	Nombre de fractionnés	2
+-	Nombres de CA cadre	3
 
-Le coef engendre le temps et donc la somme pour les actions hors projet. Dans notre exemple, il reste 10%. 
+TOTAL jours travaillables	: 203 jours 
+x Taux d'occupation projet	: 90%
+TOTAL jours vendables	: 183	
+	
+Remarque : on considère que sur 203 jours travaillables, un chef de projet consacre 20 jours (soit 90%) au "hors projet" c'est à dire aux formations, veille, participation à des congrès... qui ne peuvent pas directement être affectés à un chantier projet en particulier.
 
-Ce calcul n’est pas valable pour les pôles neutres (ORU/ … ) . La recette est répartie sur l’ensemble des jours travaillés de l’année.
-
-
+## Activité
+Chaque salarié complète le formulaire "activité". Il doit renseigner chaque jour le chantier sur lequel il a travaillé et le détail peut aller jusqu'au 1/4 de journée. L'affectation d'1 jour d'activité sur un chantier génère une charge et éventuelle une recette dans le chantier correspondant. 
 
 # Chantiers
 
@@ -78,23 +86,6 @@ Le fonctionnement est réparti entre les chantiers projet (hors chantiers missio
 
 Le hors projet est réparti entre les chantiers projet (hors chantiers neutres). La masse totale du hors projet estimée en début d’année (en principe 20 jours par chef de projet + sous traitance éventuellement) est répartie sur le nombre de jours vendables (cf calcul du nombre de jours vendables). 
 
-## Calcul du nombre de jours vendables 
-
-Les jours vendables sont estimés à 183 par personnel productif (chef de projet, expert projet, assistant projet) sur la base d’1 ETP temps plein. Ils correspondent à : 
-	
-Nombre de jours année : 	365
--	Nombre de jours we	104
--	Nombre de jours fériés	10
--	Nombre de jours CA	25
--	Nombre de jours RTT	18
--	Nombre de fractionnés	2
--	Nombres de CA cadre	3
-
-Soit TOTAL jours travaillables	: 203 jours 
-x Taux d'occupation projet	: 90%
-TOTAL jours vendables	: 183	
-	
-Remarque : on considère que sur 203 jours travaillables, un chef de projet consacre 20 jours (soit 90%) au "hors projet" c'est à dire aux formations, veille, participation à des congrès... qui ne peuvent pas directement être affectés à un chantier projet en particulier.
 
 
 # Charges/recettes
