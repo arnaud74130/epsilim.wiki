@@ -78,17 +78,20 @@ Les recettes de « fonctionnement » issues de ces chantiers neutres sont direct
 
 # Calcul des contributions Fonctionnement et Hors Projet
 
-* Chantiers "mission"
+## Chantiers "mission"
+
 Les contributions au fonctionnement pour les chantiers de type "mission" sont directement affectées en début d’année (en fonction des budgets validés) au chantier de fonctionnement. Le personnel affecté à ces chantiers a une contribution au fonctionnement égal à 0.
 
-* Calcul du fonctionnement à répartir 
+## Calcul du fonctionnement à répartir
+
 Le fonctionnement est réparti entre les chantiers projet (hors chantiers mission). La masse totale du fonctionnement estimée en début d’année est répartie sur le nombre de jours vendables (cf calcul du nombre de jours vendables).
 
-* Calcul du hors projet à répartir 
+## Calcul du hors projet à répartir 
 
 Le hors projet est réparti entre les chantiers projet (hors chantiers neutres). La masse totale du hors projet estimée en début d’année (en principe 20 jours par chef de projet + sous traitance éventuellement) est répartie sur le nombre de jours vendables (cf calcul du nombre de jours vendables). 
 
-* Exemple 
+## Exemple 
+
 Hypothèses : Un GCS a 100 000€ de charges de fonctionnement prévues pour l'année N. Il a 2 ETP chef de projet dont le cout réel annuel est 20 000€ chacun. Le GCS héberge une "mission" qui participe à ses charges de fonctionnement à hauteur de 5k€ par an. Le nombre de jours travaillables est 203. le nombre de jours vendables est 183.
 
 1) il faut calculer le montant de charges hors projet à répartir soit : ((cout réel annuel / 203)*(203-183))*nombre d'ETP
