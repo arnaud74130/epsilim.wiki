@@ -76,6 +76,9 @@ Le personnel de ces groupes aura une contribution au fonctionnement de 0 et une 
 
 Les recettes de « fonctionnement » issues de ces chantiers neutres sont directement affectées en début d’année (en fonction des budgets validés) au chantier de fonctionnement. 
 
+* Chantiers de type "congés" 
+Le chantier de type "congés" existe uniquement pour compléter l'activité. Ce chantier n'est pas valorisé en € puisque cette charge est déjà comprime dans le "cout réel". 
+
 # Calcul des contributions Fonctionnement et Hors Projet
 
 ## Chantiers "mission"
